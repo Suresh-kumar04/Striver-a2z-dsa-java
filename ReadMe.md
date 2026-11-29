@@ -26,7 +26,8 @@ Each folder holds the solutions for one topic. Files are named after the problem
 | LinkedList | [LinkedList](./LinkedList)| ✅ Done |
 | Bit Manipulation | [BitSetClass](./BitSetClass) | ✅ Done |
 | Greedy | [Greedy](./Greedy) | ✅ Done  |
-| Sliding Window | [SlidingWindow](./SlidingWindow) | 🚧 In progress |
+| Sliding Window | [SlidingWindow](./SlidingWindow) | ✅ Done |
+| Stack | [Stack](./Stack) | 🚧 In progress | 
 | Priority Queue / Heaps | [PriorityQueue](./PriorityQueue) | ✅ Done |
 | Hashing | [HashingQuestions](./HashingQuestions) | ✅ Done |
 | Custom HashMap (chaining) | [Hashing/Chaining](./Hashing/Chaining) | ✅ Done |
@@ -44,8 +45,8 @@ Each folder holds the solutions for one topic. Files are named after the problem
 
 ## Requirements
 
-- **JDK 21** (LTS): runs most of the solutions in this repo
-- **JDK 25** (LTS): required by a few solutions that use newer language features
+- **JDK 21** : runs most of the solutions in this repo
+- **JDK 25** : required by a few solutions that use newer language features
 
 Check your version with `java -version`.
 
