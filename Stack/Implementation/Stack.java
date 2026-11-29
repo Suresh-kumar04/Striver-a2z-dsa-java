@@ -1,6 +1,7 @@
 package Stack.Implementation;
 
 import java.util.Arrays;
+import java.util.ConcurrentModificationException;
 import java.util.EmptyStackException;
 import java.util.Iterator;
 import java.util.NoSuchElementException;
@@ -10,6 +11,7 @@ public class Stack<T> implements Iterable<T> {
     private Object[] data;
     private static final int INITIAL_SIZE = 10;
     private int size;
+    private int modCount;
 
     public Stack() {
         this(INITIAL_SIZE);
@@ -26,6 +28,7 @@ public class Stack<T> implements Iterable<T> {
             resize();
         }
         data[size++] = val;
+        modCount++;
         return true;
     }
 
@@ -35,6 +38,7 @@ public class Stack<T> implements Iterable<T> {
             throw new EmptyStackException();
         T item = (T) data[--size];
         data[size] = null;
+        modCount++;
         return item;
     }
 
@@ -62,15 +66,18 @@ public class Stack<T> implements Iterable<T> {
     public Iterator<T> iterator() {
         return new Iterator<>() {
             private int i = size - 1;
+            private final int expectedModCount = modCount;
 
             @Override
             public boolean hasNext() {
+                if(modCount != expectedModCount) throw new ConcurrentModificationException();
                 return i >= 0;
             }
 
             @SuppressWarnings("unchecked")
             @Override
             public T next() {
+                if(modCount != expectedModCount) throw new ConcurrentModificationException();
                 if (i < 0)
                     throw new NoSuchElementException();
                 return (T) data[i--];
