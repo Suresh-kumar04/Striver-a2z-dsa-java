@@ -13,3 +13,4 @@ test/
 *.md
 !ReadMe.md
 test.java
+Utils/
