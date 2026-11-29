@@ -28,6 +28,7 @@ Each folder holds the solutions for one topic. Files are named after the problem
 | Greedy | [Greedy](./Greedy) | ✅ Done  |
 | Sliding Window | [SlidingWindow](./SlidingWindow) | ✅ Done |
 | Stack | [Stack](./Stack) | 🚧 In progress | 
+| Queue | [Queue](./Queue) | 🚧 In progress |
 | Priority Queue / Heaps | [PriorityQueue](./PriorityQueue) | ✅ Done |
 | Hashing | [HashingQuestions](./HashingQuestions) | ✅ Done |
 | Custom HashMap (chaining) | [Hashing/Chaining](./Hashing/Chaining) | ✅ Done |
