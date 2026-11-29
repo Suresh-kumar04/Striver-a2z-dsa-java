@@ -32,6 +32,12 @@ public class CircularQueue<T>{
         return  item;
     }
 
+    @SuppressWarnings("unchecked")
+    public T peek(){
+        if(size == 0) throw new EmptyQueueException();
+        return (T)queue[head];
+    }
+    
     private void resize() {
         Object[] bigger = new Object[queue.length *2];
         for (int i = 0; i < size; i++) {
