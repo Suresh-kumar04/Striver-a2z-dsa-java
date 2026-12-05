@@ -1,4 +1,4 @@
-package Stack.PSE;
+package Stack.MonotonicStack.PSE;
 
 import Stack.Implementation.Stack;
 
