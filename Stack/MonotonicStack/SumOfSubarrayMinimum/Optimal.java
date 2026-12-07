@@ -1,4 +1,4 @@
-package Stack.SumOfSubarrayMinimum;
+package Stack.MonotonicStack.SumOfSubarrayMinimum;
 
 import Stack.Implementation.Stack;
 

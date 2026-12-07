@@ -1,4 +1,4 @@
-package Stack.SumOfSubarrayMinimum;
+package Stack.MonotonicStack.SumOfSubarrayMinimum;
 
 public class Brute {
      private static final int mod = (int)1e9+7; 

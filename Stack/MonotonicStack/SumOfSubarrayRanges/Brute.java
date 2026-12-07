@@ -1,4 +1,4 @@
-package Stack.SumOfSubarrayRanges;
+package Stack.MonotonicStack.SumOfSubarrayRanges;
 
 public class Brute {
     // You are given an integer array nums. The range of a subarray of nums is the difference between the largest and smallest element in the subarray.
