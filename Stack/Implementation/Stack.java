@@ -31,6 +31,11 @@ public class Stack<T> implements Iterable<T> {
         modCount++;
         return true;
     }
+    public void clear(){
+        this.data = new Object[INITIAL_SIZE];
+        size =0;
+        modCount++;
+    }
 
     @SuppressWarnings("unchecked")
     public T pop() {
