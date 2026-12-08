@@ -31,7 +31,8 @@ public class QuickSort {
         e--;
       }
     }
-    qs(arr, low, e);
+    // after the loop: [low..e] <= pivot, [s..high] >= pivot, anything between e and s == pivot
+    qs(arr, low, e); 
     qs(arr, s, high);
   }
 }
