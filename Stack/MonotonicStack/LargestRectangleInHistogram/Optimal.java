@@ -3,7 +3,7 @@ package Stack.MonotonicStack.LargestRectangleInHistogram;
 import Stack.Implementation.Stack;
 
 public class Optimal {
-    public int largestRectangleArea(int[] heights) {
+    public static int  largestRectangleArea(int[] heights) {
         Stack<Integer> st = new Stack<>();
         int n = heights.length;
         int max =0;
