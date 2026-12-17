@@ -26,7 +26,7 @@ Each folder holds the solutions for one topic. Files are named after the problem
 | LinkedList | [LinkedList](./LinkedList)| ✅ Done |
 | Bit Manipulation | [BitSetClass](./BitSetClass) | ✅ Done |
 | Greedy | [Greedy](./Greedy) | ✅ Done  |
-| Sliding Window | [SlidingWindow](./SlidingWindow) | |
+| Sliding Window | [SlidingWindow](./SlidingWindow) | ✅ Done |
 | Stack | [Stack](./Stack) | ✅ Done | 
 | Queue | [Queue](./Queue) | ✅ Done |
 | Priority Queue / Heaps | [PriorityQueue](./PriorityQueue) | ✅ Done |
