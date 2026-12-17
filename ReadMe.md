@@ -26,14 +26,15 @@ Each folder holds the solutions for one topic. Files are named after the problem
 | LinkedList | [LinkedList](./LinkedList)| ✅ Done |
 | Bit Manipulation | [BitSetClass](./BitSetClass) | ✅ Done |
 | Greedy | [Greedy](./Greedy) | ✅ Done  |
-| Sliding Window | [SlidingWindow](./SlidingWindow) | ✅ Done |
-| Stack | [Stack](./Stack) | 🚧 In progress | 
-| Queue | [Queue](./Queue) | 🚧 In progress |
+| Sliding Window | [SlidingWindow](./SlidingWindow) | |
+| Stack | [Stack](./Stack) | ✅ Done | 
+| Queue | [Queue](./Queue) | ✅ Done |
 | Priority Queue / Heaps | [PriorityQueue](./PriorityQueue) | ✅ Done |
 | Hashing | [HashingQuestions](./HashingQuestions) | ✅ Done |
 | Custom HashMap (chaining) | [Hashing/Chaining](./Hashing/Chaining) | ✅ Done |
 | Huffman Coding | [Huffman-coding](./Huffman-coding) | ✅ Done |
 | Euclid-Euler Perfect Number | [EuclidPrecfectNumber](./EuclidPerfectNumber) | ✅ Done |
+| Dynamic Programming | [Dynamic Programming](./dynamicprogramming) | 🚧 In progress |
 
 
 ## How I Practice
