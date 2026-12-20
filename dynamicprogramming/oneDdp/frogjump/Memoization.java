@@ -10,7 +10,7 @@ public class Memoization {
         return solve(height,0,memo);
     }
     protected int solve(int[] height , int i , int[] memo){
-        if(i == height.length) return 0;
+        if(i == height.length-1) return 0;
         if(memo[i] != -1){
             return memo[i];
         }
